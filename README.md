@@ -1,4 +1,4 @@
-# Gamer Launcher
+# Zenith Launcher
 
 A launcher for Minecraft Java Edition on 64-bit Windows.
 
@@ -16,7 +16,7 @@ A launcher for Minecraft Java Edition on 64-bit Windows.
 
 ## Install
 
-1. Run `GamerLauncherWebSetup.exe`.
+1. Run `ZenithWebSetup.exe`.
 2. If Windows warns you and you trust where you got it, click **More info → Run anyway**.
 3. Finish the setup. It downloads the launcher for you.
 
